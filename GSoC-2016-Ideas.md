@@ -1,4 +1,4 @@
-# Welcome to the GSoC ideas wiki page for 2016.
+# GSoC ideas wiki page for 2016!
 
 Here are some ideas:
 
